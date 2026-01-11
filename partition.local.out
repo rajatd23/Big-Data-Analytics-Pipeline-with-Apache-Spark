@@ -1,0 +1,574 @@
+
+The following have been reloaded with a version change:
+  1) cpu/0.17.3b => cpu/0.15.4
+
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by org.apache.spark.unsafe.Platform (file:/cm/shared/apps/spack/cpu/opt/spack/linux-centos8-zen/gcc-8.3.1/spark-3.2.1-bin-hadoop3.2/jars/spark-unsafe_2.12-3.2.1.jar) to constructor java.nio.DirectByteBuffer(long,int)
+WARNING: Please consider reporting this to the maintainers of org.apache.spark.unsafe.Platform
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+Using Spark's default log4j profile: org/apache/spark/log4j-defaults.properties
+24/10/29 12:15:32 INFO SparkContext: Running Spark version 3.2.1
+24/10/29 12:15:32 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+24/10/29 12:15:32 INFO ResourceUtils: ==============================================================
+24/10/29 12:15:32 INFO ResourceUtils: No custom resources configured for spark.driver.
+24/10/29 12:15:32 INFO ResourceUtils: ==============================================================
+24/10/29 12:15:32 INFO SparkContext: Submitted application: Graph Partition
+24/10/29 12:15:32 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+24/10/29 12:15:32 INFO ResourceProfile: Limiting resource is cpu
+24/10/29 12:15:32 INFO ResourceProfileManager: Added ResourceProfile id: 0
+24/10/29 12:15:32 INFO SecurityManager: Changing view acls to: rdungarwal
+24/10/29 12:15:32 INFO SecurityManager: Changing modify acls to: rdungarwal
+24/10/29 12:15:32 INFO SecurityManager: Changing view acls groups to: 
+24/10/29 12:15:32 INFO SecurityManager: Changing modify acls groups to: 
+24/10/29 12:15:32 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users  with view permissions: Set(rdungarwal); groups with view permissions: Set(); users  with modify permissions: Set(rdungarwal); groups with modify permissions: Set()
+24/10/29 12:15:32 INFO Utils: Successfully started service 'sparkDriver' on port 36475.
+24/10/29 12:15:32 INFO SparkEnv: Registering MapOutputTracker
+24/10/29 12:15:32 INFO SparkEnv: Registering BlockManagerMaster
+24/10/29 12:15:32 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+24/10/29 12:15:32 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+24/10/29 12:15:32 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+24/10/29 12:15:32 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-de7e64c3-82c5-474e-a297-f419abf90f5b
+24/10/29 12:15:32 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+24/10/29 12:15:32 INFO SparkEnv: Registering OutputCommitCoordinator
+24/10/29 12:15:33 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+24/10/29 12:15:33 INFO SparkUI: Bound SparkUI to 0.0.0.0, and started at http://exp-1-34.expanse.sdsc.edu:4040
+24/10/29 12:15:33 INFO SparkContext: Added JAR file:/home/rdungarwal/project5/partition.jar at spark://exp-1-34.expanse.sdsc.edu:36475/jars/partition.jar with timestamp 1730229332208
+24/10/29 12:15:33 INFO Executor: Starting executor ID driver on host exp-1-34.expanse.sdsc.edu
+24/10/29 12:15:33 INFO Executor: Fetching spark://exp-1-34.expanse.sdsc.edu:36475/jars/partition.jar with timestamp 1730229332208
+24/10/29 12:15:33 INFO TransportClientFactory: Successfully created connection to exp-1-34.expanse.sdsc.edu/198.202.103.221:36475 after 25 ms (0 ms spent in bootstraps)
+24/10/29 12:15:33 INFO Utils: Fetching spark://exp-1-34.expanse.sdsc.edu:36475/jars/partition.jar to /tmp/spark-a3412f2f-6360-416f-be00-cf5a7f7318b5/userFiles-0afad66f-03a4-4c17-8a9f-91f89186c03f/fetchFileTemp14939655529469726152.tmp
+24/10/29 12:15:33 INFO Executor: Adding file:/tmp/spark-a3412f2f-6360-416f-be00-cf5a7f7318b5/userFiles-0afad66f-03a4-4c17-8a9f-91f89186c03f/partition.jar to class loader
+24/10/29 12:15:33 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 34973.
+24/10/29 12:15:33 INFO NettyBlockTransferService: Server created on exp-1-34.expanse.sdsc.edu:34973
+24/10/29 12:15:33 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+24/10/29 12:15:33 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, exp-1-34.expanse.sdsc.edu, 34973, None)
+24/10/29 12:15:33 INFO BlockManagerMasterEndpoint: Registering block manager exp-1-34.expanse.sdsc.edu:34973 with 434.4 MiB RAM, BlockManagerId(driver, exp-1-34.expanse.sdsc.edu, 34973, None)
+24/10/29 12:15:33 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, exp-1-34.expanse.sdsc.edu, 34973, None)
+24/10/29 12:15:33 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, exp-1-34.expanse.sdsc.edu, 34973, None)
+24/10/29 12:15:34 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 219.7 KiB, free 434.2 MiB)
+24/10/29 12:15:34 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 32.1 KiB, free 434.2 MiB)
+24/10/29 12:15:34 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on exp-1-34.expanse.sdsc.edu:34973 (size: 32.1 KiB, free: 434.4 MiB)
+24/10/29 12:15:34 INFO SparkContext: Created broadcast 0 from textFile at Partition.scala:11
+24/10/29 12:15:34 INFO FileInputFormat: Total input files to process : 1
+24/10/29 12:15:34 INFO SparkContext: Starting job: zipWithIndex at Partition.scala:12
+24/10/29 12:15:34 INFO DAGScheduler: Got job 0 (zipWithIndex at Partition.scala:12) with 1 output partitions
+24/10/29 12:15:34 INFO DAGScheduler: Final stage: ResultStage 0 (zipWithIndex at Partition.scala:12)
+24/10/29 12:15:34 INFO DAGScheduler: Parents of final stage: List()
+24/10/29 12:15:34 INFO DAGScheduler: Missing parents: List()
+24/10/29 12:15:34 INFO DAGScheduler: Submitting ResultStage 0 (small-graph.txt MapPartitionsRDD[1] at textFile at Partition.scala:11), which has no missing parents
+24/10/29 12:15:34 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 4.9 KiB, free 434.1 MiB)
+24/10/29 12:15:34 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 2.8 KiB, free 434.1 MiB)
+24/10/29 12:15:34 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on exp-1-34.expanse.sdsc.edu:34973 (size: 2.8 KiB, free: 434.4 MiB)
+24/10/29 12:15:34 INFO SparkContext: Created broadcast 1 from broadcast at DAGScheduler.scala:1478
+24/10/29 12:15:34 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 0 (small-graph.txt MapPartitionsRDD[1] at textFile at Partition.scala:11) (first 15 tasks are for partitions Vector(0))
+24/10/29 12:15:34 INFO TaskSchedulerImpl: Adding task set 0.0 with 1 tasks resource profile 0
+24/10/29 12:15:34 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (exp-1-34.expanse.sdsc.edu, executor driver, partition 0, PROCESS_LOCAL, 4515 bytes) taskResourceAssignments Map()
+24/10/29 12:15:34 INFO Executor: Running task 0.0 in stage 0.0 (TID 0)
+24/10/29 12:15:34 INFO HadoopRDD: Input split: file:/home/rdungarwal/project5/small-graph.txt:0+1770
+24/10/29 12:15:34 INFO Executor: Finished task 0.0 in stage 0.0 (TID 0). 1004 bytes result sent to driver
+24/10/29 12:15:34 INFO TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 166 ms on exp-1-34.expanse.sdsc.edu (executor driver) (1/1)
+24/10/29 12:15:34 INFO DAGScheduler: ResultStage 0 (zipWithIndex at Partition.scala:12) finished in 0.266 s
+24/10/29 12:15:34 INFO DAGScheduler: Job 0 is finished. Cancelling potential speculative or zombie tasks for this job
+24/10/29 12:15:34 INFO TaskSchedulerImpl: Removed TaskSet 0.0, whose tasks have all completed, from pool 
+24/10/29 12:15:34 INFO TaskSchedulerImpl: Killing all running tasks in stage 0: Stage finished
+24/10/29 12:15:34 INFO DAGScheduler: Job 0 finished: zipWithIndex at Partition.scala:12, took 0.322504 s
+24/10/29 12:15:34 INFO MapPartitionsRDD: Removing RDD 3 from persistence list
+24/10/29 12:15:34 INFO BlockManager: Removing RDD 3
+24/10/29 12:15:34 INFO MapPartitionsRDD: Removing RDD 10 from persistence list
+24/10/29 12:15:34 INFO BlockManager: Removing RDD 10
+24/10/29 12:15:34 INFO MapPartitionsRDD: Removing RDD 17 from persistence list
+24/10/29 12:15:34 INFO BlockManager: Removing RDD 17
+24/10/29 12:15:34 INFO MapPartitionsRDD: Removing RDD 24 from persistence list
+24/10/29 12:15:34 INFO BlockManager: Removing RDD 24
+24/10/29 12:15:34 INFO MapPartitionsRDD: Removing RDD 31 from persistence list
+24/10/29 12:15:34 INFO BlockManager: Removing RDD 31
+24/10/29 12:15:34 INFO MapPartitionsRDD: Removing RDD 38 from persistence list
+24/10/29 12:15:34 INFO BlockManager: Removing RDD 38
+24/10/29 12:15:34 INFO SparkContext: Starting job: sortByKey at Partition.scala:56
+24/10/29 12:15:35 INFO DAGScheduler: Registering RDD 6 (map at Partition.scala:43) as input to shuffle 0
+24/10/29 12:15:35 INFO DAGScheduler: Registering RDD 4 (flatMap at Partition.scala:24) as input to shuffle 7
+24/10/29 12:15:35 INFO DAGScheduler: Registering RDD 11 (flatMap at Partition.scala:24) as input to shuffle 8
+24/10/29 12:15:35 INFO DAGScheduler: Registering RDD 13 (map at Partition.scala:43) as input to shuffle 1
+24/10/29 12:15:35 INFO DAGScheduler: Registering RDD 20 (map at Partition.scala:43) as input to shuffle 2
+24/10/29 12:15:35 INFO DAGScheduler: Registering RDD 18 (flatMap at Partition.scala:24) as input to shuffle 9
+24/10/29 12:15:35 INFO DAGScheduler: Registering RDD 25 (flatMap at Partition.scala:24) as input to shuffle 10
+24/10/29 12:15:35 INFO DAGScheduler: Registering RDD 27 (map at Partition.scala:43) as input to shuffle 3
+24/10/29 12:15:35 INFO DAGScheduler: Registering RDD 34 (map at Partition.scala:43) as input to shuffle 4
+24/10/29 12:15:35 INFO DAGScheduler: Registering RDD 32 (flatMap at Partition.scala:24) as input to shuffle 11
+24/10/29 12:15:35 INFO DAGScheduler: Registering RDD 41 (map at Partition.scala:43) as input to shuffle 5
+24/10/29 12:15:35 INFO DAGScheduler: Registering RDD 39 (flatMap at Partition.scala:24) as input to shuffle 12
+24/10/29 12:15:35 INFO DAGScheduler: Registering RDD 47 (map at Partition.scala:54) as input to shuffle 6
+24/10/29 12:15:35 INFO DAGScheduler: Got job 1 (sortByKey at Partition.scala:56) with 2 output partitions
+24/10/29 12:15:35 INFO DAGScheduler: Final stage: ResultStage 14 (sortByKey at Partition.scala:56)
+24/10/29 12:15:35 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 13)
+24/10/29 12:15:35 INFO DAGScheduler: Missing parents: List(ShuffleMapStage 13)
+24/10/29 12:15:35 INFO DAGScheduler: Submitting ShuffleMapStage 1 (MapPartitionsRDD[6] at map at Partition.scala:43), which has no missing parents
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 6.2 KiB, free 434.1 MiB)
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 3.5 KiB, free 434.1 MiB)
+24/10/29 12:15:35 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on exp-1-34.expanse.sdsc.edu:34973 (size: 3.5 KiB, free: 434.4 MiB)
+24/10/29 12:15:35 INFO SparkContext: Created broadcast 2 from broadcast at DAGScheduler.scala:1478
+24/10/29 12:15:35 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 1 (MapPartitionsRDD[6] at map at Partition.scala:43) (first 15 tasks are for partitions Vector(0, 1))
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Adding task set 1.0 with 2 tasks resource profile 0
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 0.0 in stage 1.0 (TID 1) (exp-1-34.expanse.sdsc.edu, executor driver, partition 0, PROCESS_LOCAL, 4614 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 1.0 in stage 1.0 (TID 2) (exp-1-34.expanse.sdsc.edu, executor driver, partition 1, PROCESS_LOCAL, 4614 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO Executor: Running task 0.0 in stage 1.0 (TID 1)
+24/10/29 12:15:35 INFO DAGScheduler: Submitting ShuffleMapStage 2 (MapPartitionsRDD[4] at flatMap at Partition.scala:24), which has no missing parents
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 6.6 KiB, free 434.1 MiB)
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 3.7 KiB, free 434.1 MiB)
+24/10/29 12:15:35 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on exp-1-34.expanse.sdsc.edu:34973 (size: 3.7 KiB, free: 434.4 MiB)
+24/10/29 12:15:35 INFO SparkContext: Created broadcast 3 from broadcast at DAGScheduler.scala:1478
+24/10/29 12:15:35 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 2 (MapPartitionsRDD[4] at flatMap at Partition.scala:24) (first 15 tasks are for partitions Vector(0, 1))
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Adding task set 2.0 with 2 tasks resource profile 0
+24/10/29 12:15:35 INFO Executor: Running task 1.0 in stage 1.0 (TID 2)
+24/10/29 12:15:35 INFO HadoopRDD: Input split: file:/home/rdungarwal/project5/small-graph.txt:0+1770
+24/10/29 12:15:35 INFO HadoopRDD: Input split: file:/home/rdungarwal/project5/small-graph.txt:1770+1771
+24/10/29 12:15:35 INFO Executor: Finished task 0.0 in stage 1.0 (TID 1). 1175 bytes result sent to driver
+24/10/29 12:15:35 INFO Executor: Finished task 1.0 in stage 1.0 (TID 2). 1218 bytes result sent to driver
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 0.0 in stage 2.0 (TID 3) (exp-1-34.expanse.sdsc.edu, executor driver, partition 0, PROCESS_LOCAL, 4614 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO Executor: Running task 0.0 in stage 2.0 (TID 3)
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 1.0 in stage 2.0 (TID 4) (exp-1-34.expanse.sdsc.edu, executor driver, partition 1, PROCESS_LOCAL, 4614 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO Executor: Running task 1.0 in stage 2.0 (TID 4)
+24/10/29 12:15:35 INFO BlockManagerInfo: Removed broadcast_1_piece0 on exp-1-34.expanse.sdsc.edu:34973 in memory (size: 2.8 KiB, free: 434.4 MiB)
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 1.0 in stage 1.0 (TID 2) in 116 ms on exp-1-34.expanse.sdsc.edu (executor driver) (1/2)
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 0.0 in stage 1.0 (TID 1) in 127 ms on exp-1-34.expanse.sdsc.edu (executor driver) (2/2)
+24/10/29 12:15:35 INFO DAGScheduler: ShuffleMapStage 1 (map at Partition.scala:43) finished in 0.138 s
+24/10/29 12:15:35 INFO DAGScheduler: looking for newly runnable stages
+24/10/29 12:15:35 INFO DAGScheduler: running: Set(ShuffleMapStage 2)
+24/10/29 12:15:35 INFO DAGScheduler: waiting: Set(ShuffleMapStage 12, ShuffleMapStage 9, ShuffleMapStage 13, ShuffleMapStage 5, ShuffleMapStage 6, ShuffleMapStage 3, ShuffleMapStage 10, ShuffleMapStage 7, ShuffleMapStage 4, ResultStage 14, ShuffleMapStage 11, ShuffleMapStage 8)
+24/10/29 12:15:35 INFO DAGScheduler: failed: Set()
+24/10/29 12:15:35 INFO HadoopRDD: Input split: file:/home/rdungarwal/project5/small-graph.txt:1770+1771
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Removed TaskSet 1.0, whose tasks have all completed, from pool 
+24/10/29 12:15:35 INFO HadoopRDD: Input split: file:/home/rdungarwal/project5/small-graph.txt:0+1770
+24/10/29 12:15:35 INFO Executor: Finished task 1.0 in stage 2.0 (TID 4). 1261 bytes result sent to driver
+24/10/29 12:15:35 INFO Executor: Finished task 0.0 in stage 2.0 (TID 3). 1261 bytes result sent to driver
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 1.0 in stage 2.0 (TID 4) in 80 ms on exp-1-34.expanse.sdsc.edu (executor driver) (1/2)
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 0.0 in stage 2.0 (TID 3) in 93 ms on exp-1-34.expanse.sdsc.edu (executor driver) (2/2)
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Removed TaskSet 2.0, whose tasks have all completed, from pool 
+24/10/29 12:15:35 INFO DAGScheduler: ShuffleMapStage 2 (flatMap at Partition.scala:24) finished in 0.193 s
+24/10/29 12:15:35 INFO DAGScheduler: looking for newly runnable stages
+24/10/29 12:15:35 INFO DAGScheduler: running: Set()
+24/10/29 12:15:35 INFO DAGScheduler: waiting: Set(ShuffleMapStage 12, ShuffleMapStage 9, ShuffleMapStage 13, ShuffleMapStage 5, ShuffleMapStage 6, ShuffleMapStage 3, ShuffleMapStage 10, ShuffleMapStage 7, ShuffleMapStage 4, ResultStage 14, ShuffleMapStage 11, ShuffleMapStage 8)
+24/10/29 12:15:35 INFO DAGScheduler: failed: Set()
+24/10/29 12:15:35 INFO DAGScheduler: Submitting ShuffleMapStage 3 (MapPartitionsRDD[11] at flatMap at Partition.scala:24), which has no missing parents
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 6.4 KiB, free 434.1 MiB)
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 3.4 KiB, free 434.1 MiB)
+24/10/29 12:15:35 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on exp-1-34.expanse.sdsc.edu:34973 (size: 3.4 KiB, free: 434.4 MiB)
+24/10/29 12:15:35 INFO SparkContext: Created broadcast 4 from broadcast at DAGScheduler.scala:1478
+24/10/29 12:15:35 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 3 (MapPartitionsRDD[11] at flatMap at Partition.scala:24) (first 15 tasks are for partitions Vector(0, 1))
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Adding task set 3.0 with 2 tasks resource profile 0
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 0.0 in stage 3.0 (TID 5) (exp-1-34.expanse.sdsc.edu, executor driver, partition 0, NODE_LOCAL, 4477 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 1.0 in stage 3.0 (TID 6) (exp-1-34.expanse.sdsc.edu, executor driver, partition 1, NODE_LOCAL, 4477 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO Executor: Running task 0.0 in stage 3.0 (TID 5)
+24/10/29 12:15:35 INFO Executor: Running task 1.0 in stage 3.0 (TID 6)
+24/10/29 12:15:35 INFO DAGScheduler: Submitting ShuffleMapStage 4 (MapPartitionsRDD[13] at map at Partition.scala:43), which has no missing parents
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_5 stored as values in memory (estimated size 6.3 KiB, free 434.1 MiB)
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 3.4 KiB, free 434.1 MiB)
+24/10/29 12:15:35 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on exp-1-34.expanse.sdsc.edu:34973 (size: 3.4 KiB, free: 434.4 MiB)
+24/10/29 12:15:35 INFO SparkContext: Created broadcast 5 from broadcast at DAGScheduler.scala:1478
+24/10/29 12:15:35 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 4 (MapPartitionsRDD[13] at map at Partition.scala:43) (first 15 tasks are for partitions Vector(0, 1))
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Adding task set 4.0 with 2 tasks resource profile 0
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (927.0 B) non-empty blocks including 2 (927.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 8 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (1020.0 B) non-empty blocks including 2 (1020.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 7 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (2.9 KiB) non-empty blocks including 2 (2.9 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (2.4 KiB) non-empty blocks including 2 (2.4 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO Executor: Finished task 0.0 in stage 3.0 (TID 5). 1476 bytes result sent to driver
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 0.0 in stage 4.0 (TID 7) (exp-1-34.expanse.sdsc.edu, executor driver, partition 0, NODE_LOCAL, 4477 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 0.0 in stage 3.0 (TID 5) in 92 ms on exp-1-34.expanse.sdsc.edu (executor driver) (1/2)
+24/10/29 12:15:35 INFO Executor: Running task 0.0 in stage 4.0 (TID 7)
+24/10/29 12:15:35 INFO Executor: Finished task 1.0 in stage 3.0 (TID 6). 1476 bytes result sent to driver
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (927.0 B) non-empty blocks including 2 (927.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 1.0 in stage 4.0 (TID 8) (exp-1-34.expanse.sdsc.edu, executor driver, partition 1, NODE_LOCAL, 4477 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 1.0 in stage 3.0 (TID 6) in 107 ms on exp-1-34.expanse.sdsc.edu (executor driver) (2/2)
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Removed TaskSet 3.0, whose tasks have all completed, from pool 
+24/10/29 12:15:35 INFO DAGScheduler: ShuffleMapStage 3 (flatMap at Partition.scala:24) finished in 0.124 s
+24/10/29 12:15:35 INFO DAGScheduler: looking for newly runnable stages
+24/10/29 12:15:35 INFO DAGScheduler: running: Set(ShuffleMapStage 4)
+24/10/29 12:15:35 INFO DAGScheduler: waiting: Set(ShuffleMapStage 12, ShuffleMapStage 9, ShuffleMapStage 13, ShuffleMapStage 5, ShuffleMapStage 6, ShuffleMapStage 10, ShuffleMapStage 7, ResultStage 14, ShuffleMapStage 11, ShuffleMapStage 8)
+24/10/29 12:15:35 INFO DAGScheduler: failed: Set()
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (2.9 KiB) non-empty blocks including 2 (2.9 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO Executor: Finished task 0.0 in stage 4.0 (TID 7). 1476 bytes result sent to driver
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 0.0 in stage 4.0 (TID 7) in 33 ms on exp-1-34.expanse.sdsc.edu (executor driver) (1/2)
+24/10/29 12:15:35 INFO Executor: Running task 1.0 in stage 4.0 (TID 8)
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (1020.0 B) non-empty blocks including 2 (1020.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (2.4 KiB) non-empty blocks including 2 (2.4 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO Executor: Finished task 1.0 in stage 4.0 (TID 8). 1476 bytes result sent to driver
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 1.0 in stage 4.0 (TID 8) in 34 ms on exp-1-34.expanse.sdsc.edu (executor driver) (2/2)
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Removed TaskSet 4.0, whose tasks have all completed, from pool 
+24/10/29 12:15:35 INFO DAGScheduler: ShuffleMapStage 4 (map at Partition.scala:43) finished in 0.128 s
+24/10/29 12:15:35 INFO DAGScheduler: looking for newly runnable stages
+24/10/29 12:15:35 INFO DAGScheduler: running: Set()
+24/10/29 12:15:35 INFO DAGScheduler: waiting: Set(ShuffleMapStage 12, ShuffleMapStage 9, ShuffleMapStage 13, ShuffleMapStage 5, ShuffleMapStage 6, ShuffleMapStage 10, ShuffleMapStage 7, ResultStage 14, ShuffleMapStage 11, ShuffleMapStage 8)
+24/10/29 12:15:35 INFO DAGScheduler: failed: Set()
+24/10/29 12:15:35 INFO DAGScheduler: Submitting ShuffleMapStage 5 (MapPartitionsRDD[20] at map at Partition.scala:43), which has no missing parents
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 6.3 KiB, free 434.1 MiB)
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 3.4 KiB, free 434.1 MiB)
+24/10/29 12:15:35 INFO BlockManagerInfo: Added broadcast_6_piece0 in memory on exp-1-34.expanse.sdsc.edu:34973 (size: 3.4 KiB, free: 434.4 MiB)
+24/10/29 12:15:35 INFO SparkContext: Created broadcast 6 from broadcast at DAGScheduler.scala:1478
+24/10/29 12:15:35 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 5 (MapPartitionsRDD[20] at map at Partition.scala:43) (first 15 tasks are for partitions Vector(0, 1))
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Adding task set 5.0 with 2 tasks resource profile 0
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 0.0 in stage 5.0 (TID 9) (exp-1-34.expanse.sdsc.edu, executor driver, partition 0, NODE_LOCAL, 4477 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 1.0 in stage 5.0 (TID 10) (exp-1-34.expanse.sdsc.edu, executor driver, partition 1, NODE_LOCAL, 4477 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO Executor: Running task 0.0 in stage 5.0 (TID 9)
+24/10/29 12:15:35 INFO Executor: Running task 1.0 in stage 5.0 (TID 10)
+24/10/29 12:15:35 INFO DAGScheduler: Submitting ShuffleMapStage 6 (MapPartitionsRDD[18] at flatMap at Partition.scala:24), which has no missing parents
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (1132.0 B) non-empty blocks including 2 (1132.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_7 stored as values in memory (estimated size 6.4 KiB, free 434.1 MiB)
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_7_piece0 stored as bytes in memory (estimated size 3.4 KiB, free 434.1 MiB)
+24/10/29 12:15:35 INFO BlockManagerInfo: Added broadcast_7_piece0 in memory on exp-1-34.expanse.sdsc.edu:34973 (size: 3.4 KiB, free: 434.3 MiB)
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (1245.0 B) non-empty blocks including 2 (1245.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 1 (2.0 KiB) non-empty blocks including 1 (2.0 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO SparkContext: Created broadcast 7 from broadcast at DAGScheduler.scala:1478
+24/10/29 12:15:35 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 6 (MapPartitionsRDD[18] at flatMap at Partition.scala:24) (first 15 tasks are for partitions Vector(0, 1))
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Adding task set 6.0 with 2 tasks resource profile 0
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 1 (2.7 KiB) non-empty blocks including 1 (2.7 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO Executor: Finished task 1.0 in stage 5.0 (TID 10). 1476 bytes result sent to driver
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 0.0 in stage 6.0 (TID 11) (exp-1-34.expanse.sdsc.edu, executor driver, partition 0, NODE_LOCAL, 4477 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 1.0 in stage 5.0 (TID 10) in 21 ms on exp-1-34.expanse.sdsc.edu (executor driver) (1/2)
+24/10/29 12:15:35 INFO Executor: Running task 0.0 in stage 6.0 (TID 11)
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (1132.0 B) non-empty blocks including 2 (1132.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 1 (2.7 KiB) non-empty blocks including 1 (2.7 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO Executor: Finished task 0.0 in stage 5.0 (TID 9). 1476 bytes result sent to driver
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 1.0 in stage 6.0 (TID 12) (exp-1-34.expanse.sdsc.edu, executor driver, partition 1, NODE_LOCAL, 4477 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 0.0 in stage 5.0 (TID 9) in 38 ms on exp-1-34.expanse.sdsc.edu (executor driver) (2/2)
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Removed TaskSet 5.0, whose tasks have all completed, from pool 
+24/10/29 12:15:35 INFO Executor: Running task 1.0 in stage 6.0 (TID 12)
+24/10/29 12:15:35 INFO DAGScheduler: ShuffleMapStage 5 (map at Partition.scala:43) finished in 0.053 s
+24/10/29 12:15:35 INFO DAGScheduler: looking for newly runnable stages
+24/10/29 12:15:35 INFO DAGScheduler: running: Set(ShuffleMapStage 6)
+24/10/29 12:15:35 INFO DAGScheduler: waiting: Set(ShuffleMapStage 12, ShuffleMapStage 9, ShuffleMapStage 13, ShuffleMapStage 10, ShuffleMapStage 7, ResultStage 14, ShuffleMapStage 11, ShuffleMapStage 8)
+24/10/29 12:15:35 INFO DAGScheduler: failed: Set()
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (1245.0 B) non-empty blocks including 2 (1245.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 1 (2.0 KiB) non-empty blocks including 1 (2.0 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO Executor: Finished task 0.0 in stage 6.0 (TID 11). 1476 bytes result sent to driver
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 0.0 in stage 6.0 (TID 11) in 48 ms on exp-1-34.expanse.sdsc.edu (executor driver) (1/2)
+24/10/29 12:15:35 INFO Executor: Finished task 1.0 in stage 6.0 (TID 12). 1476 bytes result sent to driver
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 1.0 in stage 6.0 (TID 12) in 36 ms on exp-1-34.expanse.sdsc.edu (executor driver) (2/2)
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Removed TaskSet 6.0, whose tasks have all completed, from pool 
+24/10/29 12:15:35 INFO DAGScheduler: ShuffleMapStage 6 (flatMap at Partition.scala:24) finished in 0.070 s
+24/10/29 12:15:35 INFO DAGScheduler: looking for newly runnable stages
+24/10/29 12:15:35 INFO DAGScheduler: running: Set()
+24/10/29 12:15:35 INFO DAGScheduler: waiting: Set(ShuffleMapStage 12, ShuffleMapStage 9, ShuffleMapStage 13, ShuffleMapStage 10, ShuffleMapStage 7, ResultStage 14, ShuffleMapStage 11, ShuffleMapStage 8)
+24/10/29 12:15:35 INFO DAGScheduler: failed: Set()
+24/10/29 12:15:35 INFO DAGScheduler: Submitting ShuffleMapStage 7 (MapPartitionsRDD[25] at flatMap at Partition.scala:24), which has no missing parents
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_8 stored as values in memory (estimated size 6.4 KiB, free 434.1 MiB)
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_8_piece0 stored as bytes in memory (estimated size 3.4 KiB, free 434.1 MiB)
+24/10/29 12:15:35 INFO BlockManagerInfo: Added broadcast_8_piece0 in memory on exp-1-34.expanse.sdsc.edu:34973 (size: 3.4 KiB, free: 434.3 MiB)
+24/10/29 12:15:35 INFO SparkContext: Created broadcast 8 from broadcast at DAGScheduler.scala:1478
+24/10/29 12:15:35 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 7 (MapPartitionsRDD[25] at flatMap at Partition.scala:24) (first 15 tasks are for partitions Vector(0, 1))
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Adding task set 7.0 with 2 tasks resource profile 0
+24/10/29 12:15:35 INFO DAGScheduler: Submitting ShuffleMapStage 8 (MapPartitionsRDD[27] at map at Partition.scala:43), which has no missing parents
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 0.0 in stage 7.0 (TID 13) (exp-1-34.expanse.sdsc.edu, executor driver, partition 0, NODE_LOCAL, 4477 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 1.0 in stage 7.0 (TID 14) (exp-1-34.expanse.sdsc.edu, executor driver, partition 1, NODE_LOCAL, 4477 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO Executor: Running task 1.0 in stage 7.0 (TID 14)
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_9 stored as values in memory (estimated size 6.3 KiB, free 434.1 MiB)
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_9_piece0 stored as bytes in memory (estimated size 3.4 KiB, free 434.1 MiB)
+24/10/29 12:15:35 INFO BlockManagerInfo: Added broadcast_9_piece0 in memory on exp-1-34.expanse.sdsc.edu:34973 (size: 3.4 KiB, free: 434.3 MiB)
+24/10/29 12:15:35 INFO SparkContext: Created broadcast 9 from broadcast at DAGScheduler.scala:1478
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (1245.0 B) non-empty blocks including 2 (1245.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 8 (MapPartitionsRDD[27] at map at Partition.scala:43) (first 15 tasks are for partitions Vector(0, 1))
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Adding task set 8.0 with 2 tasks resource profile 0
+24/10/29 12:15:35 INFO Executor: Running task 0.0 in stage 7.0 (TID 13)
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 1 (2.0 KiB) non-empty blocks including 1 (2.0 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (1186.0 B) non-empty blocks including 2 (1186.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 1 (2.7 KiB) non-empty blocks including 1 (2.7 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO Executor: Finished task 1.0 in stage 7.0 (TID 14). 1476 bytes result sent to driver
+24/10/29 12:15:35 INFO Executor: Finished task 0.0 in stage 7.0 (TID 13). 1476 bytes result sent to driver
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 0.0 in stage 8.0 (TID 15) (exp-1-34.expanse.sdsc.edu, executor driver, partition 0, NODE_LOCAL, 4477 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO Executor: Running task 0.0 in stage 8.0 (TID 15)
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 1.0 in stage 8.0 (TID 16) (exp-1-34.expanse.sdsc.edu, executor driver, partition 1, NODE_LOCAL, 4477 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 1.0 in stage 7.0 (TID 14) in 36 ms on exp-1-34.expanse.sdsc.edu (executor driver) (1/2)
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 0.0 in stage 7.0 (TID 13) in 37 ms on exp-1-34.expanse.sdsc.edu (executor driver) (2/2)
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Removed TaskSet 7.0, whose tasks have all completed, from pool 
+24/10/29 12:15:35 INFO DAGScheduler: ShuffleMapStage 7 (flatMap at Partition.scala:24) finished in 0.044 s
+24/10/29 12:15:35 INFO DAGScheduler: looking for newly runnable stages
+24/10/29 12:15:35 INFO DAGScheduler: running: Set(ShuffleMapStage 8)
+24/10/29 12:15:35 INFO DAGScheduler: waiting: Set(ShuffleMapStage 12, ShuffleMapStage 9, ShuffleMapStage 13, ShuffleMapStage 10, ResultStage 14, ShuffleMapStage 11)
+24/10/29 12:15:35 INFO DAGScheduler: failed: Set()
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (1186.0 B) non-empty blocks including 2 (1186.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO Executor: Running task 1.0 in stage 8.0 (TID 16)
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (1245.0 B) non-empty blocks including 2 (1245.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 1 (2.0 KiB) non-empty blocks including 1 (2.0 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 1 (2.7 KiB) non-empty blocks including 1 (2.7 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+24/10/29 12:15:35 INFO Executor: Finished task 1.0 in stage 8.0 (TID 16). 1476 bytes result sent to driver
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 1.0 in stage 8.0 (TID 16) in 41 ms on exp-1-34.expanse.sdsc.edu (executor driver) (1/2)
+24/10/29 12:15:35 INFO Executor: Finished task 0.0 in stage 8.0 (TID 15). 1476 bytes result sent to driver
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 0.0 in stage 8.0 (TID 15) in 43 ms on exp-1-34.expanse.sdsc.edu (executor driver) (2/2)
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Removed TaskSet 8.0, whose tasks have all completed, from pool 
+24/10/29 12:15:35 INFO DAGScheduler: ShuffleMapStage 8 (map at Partition.scala:43) finished in 0.078 s
+24/10/29 12:15:35 INFO DAGScheduler: looking for newly runnable stages
+24/10/29 12:15:35 INFO DAGScheduler: running: Set()
+24/10/29 12:15:35 INFO DAGScheduler: waiting: Set(ShuffleMapStage 12, ShuffleMapStage 9, ShuffleMapStage 13, ShuffleMapStage 10, ResultStage 14, ShuffleMapStage 11)
+24/10/29 12:15:35 INFO DAGScheduler: failed: Set()
+24/10/29 12:15:35 INFO DAGScheduler: Submitting ShuffleMapStage 9 (MapPartitionsRDD[34] at map at Partition.scala:43), which has no missing parents
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_10 stored as values in memory (estimated size 6.3 KiB, free 434.1 MiB)
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_10_piece0 stored as bytes in memory (estimated size 3.4 KiB, free 434.1 MiB)
+24/10/29 12:15:35 INFO BlockManagerInfo: Added broadcast_10_piece0 in memory on exp-1-34.expanse.sdsc.edu:34973 (size: 3.4 KiB, free: 434.3 MiB)
+24/10/29 12:15:35 INFO SparkContext: Created broadcast 10 from broadcast at DAGScheduler.scala:1478
+24/10/29 12:15:35 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 9 (MapPartitionsRDD[34] at map at Partition.scala:43) (first 15 tasks are for partitions Vector(0, 1))
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Adding task set 9.0 with 2 tasks resource profile 0
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 0.0 in stage 9.0 (TID 17) (exp-1-34.expanse.sdsc.edu, executor driver, partition 0, NODE_LOCAL, 4477 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 1.0 in stage 9.0 (TID 18) (exp-1-34.expanse.sdsc.edu, executor driver, partition 1, NODE_LOCAL, 4477 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO DAGScheduler: Submitting ShuffleMapStage 10 (MapPartitionsRDD[32] at flatMap at Partition.scala:24), which has no missing parents
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_11 stored as values in memory (estimated size 6.4 KiB, free 434.1 MiB)
+24/10/29 12:15:35 INFO Executor: Running task 1.0 in stage 9.0 (TID 18)
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_11_piece0 stored as bytes in memory (estimated size 3.4 KiB, free 434.1 MiB)
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (1245.0 B) non-empty blocks including 2 (1245.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 1 (2.0 KiB) non-empty blocks including 1 (2.0 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO BlockManagerInfo: Added broadcast_11_piece0 in memory on exp-1-34.expanse.sdsc.edu:34973 (size: 3.4 KiB, free: 434.3 MiB)
+24/10/29 12:15:35 INFO SparkContext: Created broadcast 11 from broadcast at DAGScheduler.scala:1478
+24/10/29 12:15:35 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 10 (MapPartitionsRDD[32] at flatMap at Partition.scala:24) (first 15 tasks are for partitions Vector(0, 1))
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Adding task set 10.0 with 2 tasks resource profile 0
+24/10/29 12:15:35 INFO Executor: Running task 0.0 in stage 9.0 (TID 17)
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (1186.0 B) non-empty blocks including 2 (1186.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 1 (2.7 KiB) non-empty blocks including 1 (2.7 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO Executor: Finished task 0.0 in stage 9.0 (TID 17). 1476 bytes result sent to driver
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 0.0 in stage 10.0 (TID 19) (exp-1-34.expanse.sdsc.edu, executor driver, partition 0, NODE_LOCAL, 4477 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO Executor: Running task 0.0 in stage 10.0 (TID 19)
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 0.0 in stage 9.0 (TID 17) in 28 ms on exp-1-34.expanse.sdsc.edu (executor driver) (1/2)
+24/10/29 12:15:35 INFO Executor: Finished task 1.0 in stage 9.0 (TID 18). 1476 bytes result sent to driver
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 1.0 in stage 10.0 (TID 20) (exp-1-34.expanse.sdsc.edu, executor driver, partition 1, NODE_LOCAL, 4477 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 1.0 in stage 9.0 (TID 18) in 33 ms on exp-1-34.expanse.sdsc.edu (executor driver) (2/2)
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Removed TaskSet 9.0, whose tasks have all completed, from pool 
+24/10/29 12:15:35 INFO DAGScheduler: ShuffleMapStage 9 (map at Partition.scala:43) finished in 0.038 s
+24/10/29 12:15:35 INFO DAGScheduler: looking for newly runnable stages
+24/10/29 12:15:35 INFO DAGScheduler: running: Set(ShuffleMapStage 10)
+24/10/29 12:15:35 INFO DAGScheduler: waiting: Set(ShuffleMapStage 12, ShuffleMapStage 13, ResultStage 14, ShuffleMapStage 11)
+24/10/29 12:15:35 INFO DAGScheduler: failed: Set()
+24/10/29 12:15:35 INFO Executor: Running task 1.0 in stage 10.0 (TID 20)
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (1245.0 B) non-empty blocks including 2 (1245.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (1186.0 B) non-empty blocks including 2 (1186.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 1 (2.0 KiB) non-empty blocks including 1 (2.0 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 1 (2.7 KiB) non-empty blocks including 1 (2.7 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO Executor: Finished task 1.0 in stage 10.0 (TID 20). 1476 bytes result sent to driver
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 1.0 in stage 10.0 (TID 20) in 24 ms on exp-1-34.expanse.sdsc.edu (executor driver) (1/2)
+24/10/29 12:15:35 INFO Executor: Finished task 0.0 in stage 10.0 (TID 19). 1476 bytes result sent to driver
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 0.0 in stage 10.0 (TID 19) in 34 ms on exp-1-34.expanse.sdsc.edu (executor driver) (2/2)
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Removed TaskSet 10.0, whose tasks have all completed, from pool 
+24/10/29 12:15:35 INFO DAGScheduler: ShuffleMapStage 10 (flatMap at Partition.scala:24) finished in 0.059 s
+24/10/29 12:15:35 INFO DAGScheduler: looking for newly runnable stages
+24/10/29 12:15:35 INFO DAGScheduler: running: Set()
+24/10/29 12:15:35 INFO DAGScheduler: waiting: Set(ShuffleMapStage 12, ShuffleMapStage 13, ResultStage 14, ShuffleMapStage 11)
+24/10/29 12:15:35 INFO DAGScheduler: failed: Set()
+24/10/29 12:15:35 INFO DAGScheduler: Submitting ShuffleMapStage 12 (MapPartitionsRDD[39] at flatMap at Partition.scala:24), which has no missing parents
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_12 stored as values in memory (estimated size 6.4 KiB, free 434.1 MiB)
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_12_piece0 stored as bytes in memory (estimated size 3.4 KiB, free 434.0 MiB)
+24/10/29 12:15:35 INFO BlockManagerInfo: Added broadcast_12_piece0 in memory on exp-1-34.expanse.sdsc.edu:34973 (size: 3.4 KiB, free: 434.3 MiB)
+24/10/29 12:15:35 INFO SparkContext: Created broadcast 12 from broadcast at DAGScheduler.scala:1478
+24/10/29 12:15:35 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 12 (MapPartitionsRDD[39] at flatMap at Partition.scala:24) (first 15 tasks are for partitions Vector(0, 1))
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Adding task set 12.0 with 2 tasks resource profile 0
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 0.0 in stage 12.0 (TID 21) (exp-1-34.expanse.sdsc.edu, executor driver, partition 0, NODE_LOCAL, 4477 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 1.0 in stage 12.0 (TID 22) (exp-1-34.expanse.sdsc.edu, executor driver, partition 1, NODE_LOCAL, 4477 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO Executor: Running task 1.0 in stage 12.0 (TID 22)
+24/10/29 12:15:35 INFO DAGScheduler: Submitting ShuffleMapStage 11 (MapPartitionsRDD[41] at map at Partition.scala:43), which has no missing parents
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_13 stored as values in memory (estimated size 6.3 KiB, free 434.0 MiB)
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (1245.0 B) non-empty blocks including 2 (1245.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_13_piece0 stored as bytes in memory (estimated size 3.4 KiB, free 434.0 MiB)
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 1 (2.0 KiB) non-empty blocks including 1 (2.0 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO Executor: Running task 0.0 in stage 12.0 (TID 21)
+24/10/29 12:15:35 INFO BlockManagerInfo: Added broadcast_13_piece0 in memory on exp-1-34.expanse.sdsc.edu:34973 (size: 3.4 KiB, free: 434.3 MiB)
+24/10/29 12:15:35 INFO SparkContext: Created broadcast 13 from broadcast at DAGScheduler.scala:1478
+24/10/29 12:15:35 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 11 (MapPartitionsRDD[41] at map at Partition.scala:43) (first 15 tasks are for partitions Vector(0, 1))
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Adding task set 11.0 with 2 tasks resource profile 0
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (1186.0 B) non-empty blocks including 2 (1186.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 1 (2.7 KiB) non-empty blocks including 1 (2.7 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO Executor: Finished task 1.0 in stage 12.0 (TID 22). 1476 bytes result sent to driver
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 0.0 in stage 11.0 (TID 23) (exp-1-34.expanse.sdsc.edu, executor driver, partition 0, NODE_LOCAL, 4477 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 1.0 in stage 12.0 (TID 22) in 21 ms on exp-1-34.expanse.sdsc.edu (executor driver) (1/2)
+24/10/29 12:15:35 INFO Executor: Finished task 0.0 in stage 12.0 (TID 21). 1476 bytes result sent to driver
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 1.0 in stage 11.0 (TID 24) (exp-1-34.expanse.sdsc.edu, executor driver, partition 1, NODE_LOCAL, 4477 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO Executor: Running task 0.0 in stage 11.0 (TID 23)
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 0.0 in stage 12.0 (TID 21) in 24 ms on exp-1-34.expanse.sdsc.edu (executor driver) (2/2)
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Removed TaskSet 12.0, whose tasks have all completed, from pool 
+24/10/29 12:15:35 INFO Executor: Running task 1.0 in stage 11.0 (TID 24)
+24/10/29 12:15:35 INFO DAGScheduler: ShuffleMapStage 12 (flatMap at Partition.scala:24) finished in 0.030 s
+24/10/29 12:15:35 INFO DAGScheduler: looking for newly runnable stages
+24/10/29 12:15:35 INFO DAGScheduler: running: Set(ShuffleMapStage 11)
+24/10/29 12:15:35 INFO DAGScheduler: waiting: Set(ShuffleMapStage 13, ResultStage 14)
+24/10/29 12:15:35 INFO DAGScheduler: failed: Set()
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (1245.0 B) non-empty blocks including 2 (1245.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 1 (2.0 KiB) non-empty blocks including 1 (2.0 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (1186.0 B) non-empty blocks including 2 (1186.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 1 (2.7 KiB) non-empty blocks including 1 (2.7 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO Executor: Finished task 1.0 in stage 11.0 (TID 24). 1476 bytes result sent to driver
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 1.0 in stage 11.0 (TID 24) in 20 ms on exp-1-34.expanse.sdsc.edu (executor driver) (1/2)
+24/10/29 12:15:35 INFO Executor: Finished task 0.0 in stage 11.0 (TID 23). 1476 bytes result sent to driver
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 0.0 in stage 11.0 (TID 23) in 25 ms on exp-1-34.expanse.sdsc.edu (executor driver) (2/2)
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Removed TaskSet 11.0, whose tasks have all completed, from pool 
+24/10/29 12:15:35 INFO DAGScheduler: ShuffleMapStage 11 (map at Partition.scala:43) finished in 0.045 s
+24/10/29 12:15:35 INFO DAGScheduler: looking for newly runnable stages
+24/10/29 12:15:35 INFO DAGScheduler: running: Set()
+24/10/29 12:15:35 INFO DAGScheduler: waiting: Set(ShuffleMapStage 13, ResultStage 14)
+24/10/29 12:15:35 INFO DAGScheduler: failed: Set()
+24/10/29 12:15:35 INFO DAGScheduler: Submitting ShuffleMapStage 13 (MapPartitionsRDD[47] at map at Partition.scala:54), which has no missing parents
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_14 stored as values in memory (estimated size 7.3 KiB, free 434.0 MiB)
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_14_piece0 stored as bytes in memory (estimated size 3.9 KiB, free 434.0 MiB)
+24/10/29 12:15:35 INFO BlockManagerInfo: Added broadcast_14_piece0 in memory on exp-1-34.expanse.sdsc.edu:34973 (size: 3.9 KiB, free: 434.3 MiB)
+24/10/29 12:15:35 INFO SparkContext: Created broadcast 14 from broadcast at DAGScheduler.scala:1478
+24/10/29 12:15:35 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 13 (MapPartitionsRDD[47] at map at Partition.scala:54) (first 15 tasks are for partitions Vector(0, 1))
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Adding task set 13.0 with 2 tasks resource profile 0
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 0.0 in stage 13.0 (TID 25) (exp-1-34.expanse.sdsc.edu, executor driver, partition 0, NODE_LOCAL, 4477 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 1.0 in stage 13.0 (TID 26) (exp-1-34.expanse.sdsc.edu, executor driver, partition 1, NODE_LOCAL, 4477 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO Executor: Running task 0.0 in stage 13.0 (TID 25)
+24/10/29 12:15:35 INFO Executor: Running task 1.0 in stage 13.0 (TID 26)
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (1245.0 B) non-empty blocks including 2 (1245.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (1186.0 B) non-empty blocks including 2 (1186.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 1 (2.7 KiB) non-empty blocks including 1 (2.7 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 1 (2.0 KiB) non-empty blocks including 1 (2.0 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO MemoryStore: Block rdd_45_1 stored as values in memory (estimated size 14.5 KiB, free 434.0 MiB)
+24/10/29 12:15:35 INFO BlockManagerInfo: Added rdd_45_1 in memory on exp-1-34.expanse.sdsc.edu:34973 (size: 14.5 KiB, free: 434.3 MiB)
+24/10/29 12:15:35 INFO MemoryStore: Block rdd_45_0 stored as values in memory (estimated size 19.3 KiB, free 434.0 MiB)
+24/10/29 12:15:35 INFO BlockManagerInfo: Added rdd_45_0 in memory on exp-1-34.expanse.sdsc.edu:34973 (size: 19.3 KiB, free: 434.3 MiB)
+24/10/29 12:15:35 INFO Executor: Finished task 1.0 in stage 13.0 (TID 26). 1476 bytes result sent to driver
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 1.0 in stage 13.0 (TID 26) in 42 ms on exp-1-34.expanse.sdsc.edu (executor driver) (1/2)
+24/10/29 12:15:35 INFO Executor: Finished task 0.0 in stage 13.0 (TID 25). 1476 bytes result sent to driver
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 0.0 in stage 13.0 (TID 25) in 61 ms on exp-1-34.expanse.sdsc.edu (executor driver) (2/2)
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Removed TaskSet 13.0, whose tasks have all completed, from pool 
+24/10/29 12:15:35 INFO DAGScheduler: ShuffleMapStage 13 (map at Partition.scala:54) finished in 0.085 s
+24/10/29 12:15:35 INFO DAGScheduler: looking for newly runnable stages
+24/10/29 12:15:35 INFO DAGScheduler: running: Set()
+24/10/29 12:15:35 INFO DAGScheduler: waiting: Set(ResultStage 14)
+24/10/29 12:15:35 INFO DAGScheduler: failed: Set()
+24/10/29 12:15:35 INFO DAGScheduler: Submitting ResultStage 14 (MapPartitionsRDD[50] at sortByKey at Partition.scala:56), which has no missing parents
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_15 stored as values in memory (estimated size 6.9 KiB, free 434.0 MiB)
+24/10/29 12:15:35 INFO MemoryStore: Block broadcast_15_piece0 stored as bytes in memory (estimated size 3.7 KiB, free 434.0 MiB)
+24/10/29 12:15:35 INFO BlockManagerInfo: Added broadcast_15_piece0 in memory on exp-1-34.expanse.sdsc.edu:34973 (size: 3.7 KiB, free: 434.3 MiB)
+24/10/29 12:15:35 INFO SparkContext: Created broadcast 15 from broadcast at DAGScheduler.scala:1478
+24/10/29 12:15:35 INFO DAGScheduler: Submitting 2 missing tasks from ResultStage 14 (MapPartitionsRDD[50] at sortByKey at Partition.scala:56) (first 15 tasks are for partitions Vector(0, 1))
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Adding task set 14.0 with 2 tasks resource profile 0
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 0.0 in stage 14.0 (TID 27) (exp-1-34.expanse.sdsc.edu, executor driver, partition 0, NODE_LOCAL, 4271 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO TaskSetManager: Starting task 1.0 in stage 14.0 (TID 28) (exp-1-34.expanse.sdsc.edu, executor driver, partition 1, NODE_LOCAL, 4271 bytes) taskResourceAssignments Map()
+24/10/29 12:15:35 INFO Executor: Running task 1.0 in stage 14.0 (TID 28)
+24/10/29 12:15:35 INFO Executor: Running task 0.0 in stage 14.0 (TID 27)
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (120.0 B) non-empty blocks including 2 (120.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Getting 2 (144.0 B) non-empty blocks including 2 (144.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:35 INFO Executor: Finished task 0.0 in stage 14.0 (TID 27). 1540 bytes result sent to driver
+24/10/29 12:15:35 INFO Executor: Finished task 1.0 in stage 14.0 (TID 28). 1524 bytes result sent to driver
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 0.0 in stage 14.0 (TID 27) in 29 ms on exp-1-34.expanse.sdsc.edu (executor driver) (1/2)
+24/10/29 12:15:35 INFO TaskSetManager: Finished task 1.0 in stage 14.0 (TID 28) in 28 ms on exp-1-34.expanse.sdsc.edu (executor driver) (2/2)
+24/10/29 12:15:35 INFO TaskSchedulerImpl: Removed TaskSet 14.0, whose tasks have all completed, from pool 
+24/10/29 12:15:36 INFO DAGScheduler: ResultStage 14 (sortByKey at Partition.scala:56) finished in 0.039 s
+24/10/29 12:15:36 INFO DAGScheduler: Job 1 is finished. Cancelling potential speculative or zombie tasks for this job
+24/10/29 12:15:36 INFO TaskSchedulerImpl: Killing all running tasks in stage 14: Stage finished
+24/10/29 12:15:36 INFO DAGScheduler: Job 1 finished: sortByKey at Partition.scala:56, took 1.069355 s
+24/10/29 12:15:36 INFO SparkContext: Starting job: collect at Partition.scala:56
+24/10/29 12:15:36 INFO DAGScheduler: Registering RDD 48 (reduceByKey at Partition.scala:55) as input to shuffle 13
+24/10/29 12:15:36 INFO DAGScheduler: Got job 2 (collect at Partition.scala:56) with 2 output partitions
+24/10/29 12:15:36 INFO DAGScheduler: Final stage: ResultStage 29 (collect at Partition.scala:56)
+24/10/29 12:15:36 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 28)
+24/10/29 12:15:36 INFO DAGScheduler: Missing parents: List(ShuffleMapStage 28)
+24/10/29 12:15:36 INFO DAGScheduler: Submitting ShuffleMapStage 28 (ShuffledRDD[48] at reduceByKey at Partition.scala:55), which has no missing parents
+24/10/29 12:15:36 INFO MemoryStore: Block broadcast_16 stored as values in memory (estimated size 5.2 KiB, free 434.0 MiB)
+24/10/29 12:15:36 INFO MemoryStore: Block broadcast_16_piece0 stored as bytes in memory (estimated size 3.2 KiB, free 434.0 MiB)
+24/10/29 12:15:36 INFO BlockManagerInfo: Added broadcast_16_piece0 in memory on exp-1-34.expanse.sdsc.edu:34973 (size: 3.2 KiB, free: 434.3 MiB)
+24/10/29 12:15:36 INFO SparkContext: Created broadcast 16 from broadcast at DAGScheduler.scala:1478
+24/10/29 12:15:36 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 28 (ShuffledRDD[48] at reduceByKey at Partition.scala:55) (first 15 tasks are for partitions Vector(0, 1))
+24/10/29 12:15:36 INFO TaskSchedulerImpl: Adding task set 28.0 with 2 tasks resource profile 0
+24/10/29 12:15:36 INFO TaskSetManager: Starting task 0.0 in stage 28.0 (TID 29) (exp-1-34.expanse.sdsc.edu, executor driver, partition 0, NODE_LOCAL, 4260 bytes) taskResourceAssignments Map()
+24/10/29 12:15:36 INFO TaskSetManager: Starting task 1.0 in stage 28.0 (TID 30) (exp-1-34.expanse.sdsc.edu, executor driver, partition 1, NODE_LOCAL, 4260 bytes) taskResourceAssignments Map()
+24/10/29 12:15:36 INFO Executor: Running task 0.0 in stage 28.0 (TID 29)
+24/10/29 12:15:36 INFO Executor: Running task 1.0 in stage 28.0 (TID 30)
+24/10/29 12:15:36 INFO ShuffleBlockFetcherIterator: Getting 2 (120.0 B) non-empty blocks including 2 (120.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:36 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:36 INFO ShuffleBlockFetcherIterator: Getting 2 (144.0 B) non-empty blocks including 2 (144.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:36 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:36 INFO Executor: Finished task 0.0 in stage 28.0 (TID 29). 1476 bytes result sent to driver
+24/10/29 12:15:36 INFO TaskSetManager: Finished task 0.0 in stage 28.0 (TID 29) in 30 ms on exp-1-34.expanse.sdsc.edu (executor driver) (1/2)
+24/10/29 12:15:36 INFO Executor: Finished task 1.0 in stage 28.0 (TID 30). 1476 bytes result sent to driver
+24/10/29 12:15:36 INFO TaskSetManager: Finished task 1.0 in stage 28.0 (TID 30) in 38 ms on exp-1-34.expanse.sdsc.edu (executor driver) (2/2)
+24/10/29 12:15:36 INFO TaskSchedulerImpl: Removed TaskSet 28.0, whose tasks have all completed, from pool 
+24/10/29 12:15:36 INFO DAGScheduler: ShuffleMapStage 28 (reduceByKey at Partition.scala:55) finished in 0.046 s
+24/10/29 12:15:36 INFO DAGScheduler: looking for newly runnable stages
+24/10/29 12:15:36 INFO DAGScheduler: running: Set()
+24/10/29 12:15:36 INFO DAGScheduler: waiting: Set(ResultStage 29)
+24/10/29 12:15:36 INFO DAGScheduler: failed: Set()
+24/10/29 12:15:36 INFO DAGScheduler: Submitting ResultStage 29 (ShuffledRDD[51] at sortByKey at Partition.scala:56), which has no missing parents
+24/10/29 12:15:36 INFO MemoryStore: Block broadcast_17 stored as values in memory (estimated size 5.1 KiB, free 434.0 MiB)
+24/10/29 12:15:36 INFO MemoryStore: Block broadcast_17_piece0 stored as bytes in memory (estimated size 3.0 KiB, free 434.0 MiB)
+24/10/29 12:15:36 INFO BlockManagerInfo: Added broadcast_17_piece0 in memory on exp-1-34.expanse.sdsc.edu:34973 (size: 3.0 KiB, free: 434.3 MiB)
+24/10/29 12:15:36 INFO SparkContext: Created broadcast 17 from broadcast at DAGScheduler.scala:1478
+24/10/29 12:15:36 INFO DAGScheduler: Submitting 2 missing tasks from ResultStage 29 (ShuffledRDD[51] at sortByKey at Partition.scala:56) (first 15 tasks are for partitions Vector(0, 1))
+24/10/29 12:15:36 INFO TaskSchedulerImpl: Adding task set 29.0 with 2 tasks resource profile 0
+24/10/29 12:15:36 INFO TaskSetManager: Starting task 0.0 in stage 29.0 (TID 31) (exp-1-34.expanse.sdsc.edu, executor driver, partition 0, NODE_LOCAL, 4271 bytes) taskResourceAssignments Map()
+24/10/29 12:15:36 INFO TaskSetManager: Starting task 1.0 in stage 29.0 (TID 32) (exp-1-34.expanse.sdsc.edu, executor driver, partition 1, NODE_LOCAL, 4271 bytes) taskResourceAssignments Map()
+24/10/29 12:15:36 INFO Executor: Running task 0.0 in stage 29.0 (TID 31)
+24/10/29 12:15:36 INFO ShuffleBlockFetcherIterator: Getting 2 (115.0 B) non-empty blocks including 2 (115.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:36 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:36 INFO Executor: Running task 1.0 in stage 29.0 (TID 32)
+24/10/29 12:15:36 INFO ShuffleBlockFetcherIterator: Getting 2 (114.0 B) non-empty blocks including 2 (114.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+24/10/29 12:15:36 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+24/10/29 12:15:36 INFO Executor: Finished task 0.0 in stage 29.0 (TID 31). 1550 bytes result sent to driver
+24/10/29 12:15:36 INFO TaskSetManager: Finished task 0.0 in stage 29.0 (TID 31) in 24 ms on exp-1-34.expanse.sdsc.edu (executor driver) (1/2)
+24/10/29 12:15:36 INFO Executor: Finished task 1.0 in stage 29.0 (TID 32). 1489 bytes result sent to driver
+24/10/29 12:15:36 INFO TaskSetManager: Finished task 1.0 in stage 29.0 (TID 32) in 28 ms on exp-1-34.expanse.sdsc.edu (executor driver) (2/2)
+24/10/29 12:15:36 INFO TaskSchedulerImpl: Removed TaskSet 29.0, whose tasks have all completed, from pool 
+24/10/29 12:15:36 INFO DAGScheduler: ResultStage 29 (collect at Partition.scala:56) finished in 0.033 s
+24/10/29 12:15:36 INFO DAGScheduler: Job 2 is finished. Cancelling potential speculative or zombie tasks for this job
+24/10/29 12:15:36 INFO TaskSchedulerImpl: Killing all running tasks in stage 29: Stage finished
+24/10/29 12:15:36 INFO DAGScheduler: Job 2 finished: collect at Partition.scala:56, took 0.088292 s
+(69,21)
+(80,12)
+(82,9)
+(88,5)
+(96,5)
+(98,2)
+(107,3)
+(113,3)
+(118,2)
+(125,2)
+24/10/29 12:15:36 INFO SparkUI: Stopped Spark web UI at http://exp-1-34.expanse.sdsc.edu:4040
+24/10/29 12:15:36 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+24/10/29 12:15:36 INFO MemoryStore: MemoryStore cleared
+24/10/29 12:15:36 INFO BlockManager: BlockManager stopped
+24/10/29 12:15:36 INFO BlockManagerMaster: BlockManagerMaster stopped
+24/10/29 12:15:36 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+24/10/29 12:15:36 INFO SparkContext: Successfully stopped SparkContext
+24/10/29 12:15:36 INFO ShutdownHookManager: Shutdown hook called
+24/10/29 12:15:36 INFO ShutdownHookManager: Deleting directory /tmp/spark-a7015e2b-d98c-4866-aea6-efee522e39ad
+24/10/29 12:15:36 INFO ShutdownHookManager: Deleting directory /tmp/spark-a3412f2f-6360-416f-be00-cf5a7f7318b5
